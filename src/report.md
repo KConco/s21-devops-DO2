@@ -150,3 +150,13 @@ IP-адрес	192.167.38.54	→ 11000000.10100111.00100110.00110110 <br>
 
 ![alt text](image-22.png) **Скрин**: вызов и вывод использованных команд (tcpdump и ping) <br>
 
+## Part 6. Динамическая настройка IP с помощью **DHCP** <br>
+
+![alt text](image-23.png) **Скрин**: */etc/dhcp/dhcpd.conf* и *resolv.conf* <br>
+![alt text](image-24.png) **Скрин**: видим пинг и что IP присвоен динамически <br>
+![alt text](image-25.png) **Скрин**: с содержанием изменённого файла *etc/netplan/00-installer-config.yaml* <br>
+
+![alt text](image-26.png)**Скрин**: */etc/dhcp/dhcpd.conf* и *resolv.conf* для r1 <br>
+
+![alt text](image-27.png) **Скрин**: запрашиваем с ws21 обновление IP-адреса командой dhclient<br>
+
